@@ -14,21 +14,21 @@
 
 > **Um minuto no campo:** veja a reserva mudar ao longo das gerações. O GIF é uma prévia ilustrativa da interface e da progressão, não uma gravação de navegador.
 
-![Demonstração ilustrativa de evolução no BioWeave](docs/previews/bioweave-evolution.gif)
+![Demonstração ilustrativa de evolução no BioWeave](docs/previews/bioweave-evolution-v2.gif)
 
 BioWeave é um laboratório interativo de vida artificial. Cada organismo carrega um genoma próprio, sensores e uma pequena rede neural. No campo, procura frutos, evita ameaças, consome energia, envelhece e pode deixar descendentes com mutações.
 
 ## A interface
 
-A bancada combina um campo ecológico central, um caderno lateral e uma lupa de espécime. A paleta vem de musgo, argila e papel de herbário; os organismos são desenhados diretamente no Canvas 2D. O painel lateral preserva a frase e os dados dentro dos limites do cartão em telas estreitas.
+A bancada combina um campo ecológico central, um caderno lateral e uma lupa de espécime. A paleta vem de musgo, argila e papel de herbário; os organismos são desenhados diretamente no Canvas 2D. Ajustei a tipografia e o espaçamento do caderno lateral para que a frase caiba no cartão sem inclinação ou transbordamento. As prévias e o GIF abaixo foram gerados novamente com a correção.
 
 | Reserva de musgo | Linhagens registradas |
 | --- | --- |
-| ![Campo BioWeave com população de criaturas](docs/previews/bioweave-lab.png) | ![Painel de linhagens com organismos exportáveis](docs/previews/bioweave-lineages.png) |
+| ![Campo BioWeave com população de criaturas](docs/previews/bioweave-lab-v2.png) | ![Painel de linhagens com organismos exportáveis](docs/previews/bioweave-lineages-v2.png) |
 
 ### Arena de comparação
 
-![Prévia da arena local comparando dois genomas](docs/previews/bioweave-arena.png)
+![Prévia da arena local comparando dois genomas](docs/previews/bioweave-arena-v2.png)
 
 > As imagens de `docs/previews` são composições ilustrativas da interface e do conceito. O campo real é gerado proceduralmente a cada sessão; o GIF mostra a direção visual da progressão.
 

@@ -44,7 +44,7 @@ def create(kind='main',frame=0):
   # Carefully wrapped note inside the card
   roundbox(d,(20,588,187,810),0,'#e3e1d6')
   text(d,(32,607),'CADERNO 08',micro,C['rust'])
-  for j,line in enumerate(['Um cérebro','pequeno também','aprende a','contornar o','mundo.']):text(d,(32,640+j*28),line,note,C['ink'])
+  for j,line in enumerate(['Um cérebro','pequeno','também','aprende a','contornar','o mundo.']):text(d,(32,640+j*23),line,note,C['ink'])
   text(d,(32,787),'— observação de bancada',micro,C['muted'])
   d.line((24,850,185,850),fill=C['line']);d.ellipse((30,871,39,880),fill=C['leaf']);text(d,(48,868),'SIMULAÇÃO LOCAL',micro,C['muted']);text(d,(48,882),'SEM CONEXÃO EXTERNA',micro,C['moss'])
   # main content starts at 232
@@ -123,8 +123,8 @@ def create(kind='main',frame=0):
   return im
 
 frames=[create('main',i) for i in range(6)]
-frames[0].save(OUT/'bioweave-lab.png',optimize=True)
-create('lineage',3).save(OUT/'bioweave-lineages.png',optimize=True)
-create('arena',4).save(OUT/'bioweave-arena.png',optimize=True)
-frames[0].save(OUT/'bioweave-evolution.gif',save_all=True,append_images=frames[1:],duration=[2500]*6,loop=0,optimize=True,disposal=2)
-print('Created two illustrative screens, one arena preview, and a 15-second evolution GIF.')
+frames[0].save(OUT/'bioweave-lab-v2.png',optimize=True)
+create('lineage',3).save(OUT/'bioweave-lineages-v2.png',optimize=True)
+create('arena',4).save(OUT/'bioweave-arena-v2.png',optimize=True)
+frames[0].save(OUT/'bioweave-evolution-v2.gif',save_all=True,append_images=frames[1:],duration=[2500]*6,loop=0,optimize=True,disposal=2)
+print('Created corrected illustrative screens and a 15-second evolution GIF.')
